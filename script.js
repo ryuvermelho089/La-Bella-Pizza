@@ -1,6 +1,6 @@
 
 // WHATSAPP CONFIGURATION
-const whatsappNumber = "5544998208474";
+const whatsappNumber = "50000000000";
 
 // MOBILE NAVIGATION
 const menuToggle = document.getElementById("menu-toggle");
